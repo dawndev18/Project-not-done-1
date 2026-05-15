@@ -1,0 +1,48 @@
+/*  */
+@media (max-width: 74em) {
+  html {
+    /* 9px / 16px =  56.25%*/
+    font-size: 56.25%;
+  }
+
+  .dashboard {
+    padding: 2rem;
+  }
+
+  .balance-section {
+    padding: 2rem;
+  }
+
+  .summary-section {
+    padding: 2rem;
+  }
+}
+
+/*  */
+@media (max-width: 49em) {
+  html {
+    /* 8px / 16px =  56.25%*/
+    font-size: 50%;
+  }
+}
+
+/*  */
+@media (max-width: 34em) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome {
+    font-size: 1.6rem;
+  }
+
+  .summary-section {
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+  }
+
+  .logo {
+    width: 2rem;
+  }
+}

@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <!-- Google font link -->
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Linking the css -->
+    <link
+      rel="stylesheet"
+      href="/css/general.css"
+    />
+    <link
+      rel="stylesheet"
+      href="/css/style.css"
+    />
+    <link
+      rel="stylesheet"
+      href="/css/mediaqu.css"
+    />
+
+    <!--  -->
+    <title>Bankist</title>
+  </head>
+  <body>
+    <!-- The Nvbar -->
+    <nav class="navbar-section container section">
+      <div class="navbar-section-content">
+        <p class="welcome">Login and Get started</p>
+        <p class="welcome">Hi, Dawn</p>
+      </div>
+
+      <img
+        class="logo"
+        src="/image/logo.png"
+        alt=""
+      />
+
+      <form class="login-form">
+        <input
+          class="login-form-input"
+          type="text"
+          placeholder="user"
+        />
+        <input
+          class="login-form-input"
+          type="number"
+          placeholder="PIN"
+          maxlength="5"
+        />
+
+        <button class="login-btn">→</button>
+      </form>
+    </nav>
+    <!-- The balance section -->
+    <section class="balance-section container section">
+      <div>
+        <p class="balance-label">Current balance</p>
+        <p class="balance-date">As of <span class="date">12/09/2023</span></p>
+      </div>
+      <p class="balance-number">$0000</p>
+    </section>
+
+    <!-- The dashboard section-->
+    <main class="dashboard section container grid grid--cols--4">
+      <!-- The movement section -->
+      <section class="movement-section">
+        <div class="movement-row">
+          <div class="movement-type movements-type--deposit">2 deposit</div>
+          <div class="movement-date">3days ago</div>
+          <div class="movement-number">$ 3 000</div>
+        </div>
+
+        <div class="movement-row">
+          <div class="movement-type movements-type--withdrawal">
+            1 withdrawal
+          </div>
+          <div class="movement-date">12/03/2026</div>
+          <div class="movement-number">-$ 5000</div>
+        </div>
+      </section>
+
+      <!-- The cols right -->
+      <section class="right">
+        <!-- operation operation--transfer -->
+        <div class="operation operation--transfer">
+          <h2 class="operation--transfer--heading">Transfer money</h2>
+          <form class="form form--transfer grid grid--cols--5">
+            <input
+              type="text"
+              class="form-input form-input--tansfer-to"
+              placeholder="user"
+            />
+            <input
+              type="number"
+              class="form-input form-input--tansfer-amount"
+              placeholder="0.00"
+            />
+            <button class="form-btn form-btn--input-transfer">→</button>
+            <label class="form-label">Transfer To</label>
+            <label class="form-label">Amount</label>
+          </form>
+        </div>
+        <!-- operation operation--loan -->
+        <div class="operation operation--loan">
+          <h2 class="operation--loan-heading">Request loan</h2>
+          <form class="form form--loan">
+            <input
+              type="number"
+              placeholder="enter amount"
+              class="form-input form-input-loan"
+            />
+            <label class="form-label form-label--loan">Amount</label>
+            <button class="form-btn form-btn--input-loan">→</button>
+          </form>
+        </div>
+        <!-- operation operation--close -->
+        <div class="operation operation--close">
+          <h2 class="operation--close--heading">Transfer money</h2>
+          <form class="form form--close grid grid--cols--5">
+            <input
+              type="text"
+              class="form-input form-input--close-to"
+              placeholder="user"
+            />
+            <input
+              type="number"
+              class="form-input form-input--close-amount"
+              placeholder="PIN"
+            />
+            <button class="form-btn form-btn--input-close">→</button>
+            <label class="form-label">Confirm user</label>
+            <label class="form-label">Confirm PIN</label>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="summary-section container section">
+      <p class="summary-label">IN</p>
+      <p class="summary-value summary-value--in">$ 0000</p>
+      <p class="summary-label">Out</p>
+      <p class="summary-value summary-value--out">$ 0000</p>
+      <p class="summary-label">Interest</p>
+      <p class="summary-value summary-value--interest">$ 0000</p>
+      <button class="btn--SORT">↓ SORT</button>
+
+      <p class="logout-timer">
+        You will be logged out in <span class="timer">05:00</span>
+      </p>
+    </footer>
+  </body>
+</html>
